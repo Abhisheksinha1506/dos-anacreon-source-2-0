@@ -1,7 +1,28 @@
 # Anacreon 2.0 (DOS) - Source Code Analysis
 
-
 ![dos-anacreon-source-2-0 Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Pascal/Assembly)"]
+        UI["Root Entry"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["docs"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Overview
 This repository contains the source code for the 2004 "resurrected" version 2.0 of **Anacreon: Reconstruction 4021**, a classic 4X space strategy game originally developed by George Moromisato in the late 1980s. This specific version was maintained and expanded by **Adam Luker** between 2003 and 2004, introducing significant features and bug fixes to the legendary DOS title.
