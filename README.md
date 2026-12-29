@@ -1,5 +1,8 @@
 # Anacreon 2.0 (DOS) - Source Code Analysis
 
+
+![dos-anacreon-source-2-0 Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains the source code for the 2004 "resurrected" version 2.0 of **Anacreon: Reconstruction 4021**, a classic 4X space strategy game originally developed by George Moromisato in the late 1980s. This specific version was maintained and expanded by **Adam Luker** between 2003 and 2004, introducing significant features and bug fixes to the legendary DOS title.
 
